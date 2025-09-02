@@ -15,17 +15,20 @@
     },
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "app.rork.communityguide-local-review-app"
+      "bundleIdentifier": "app.rork.communityguide-local-review-app",
+      "jsEngine": "hermes"
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#ffffff",
+        "jsEngine": "hermes"
       },
       "package": "app.rork.communityguide-local-review-app"
     },
     "web": {
-      "favicon": "./assets/images/favicon.png"
+      "favicon": "./assets/images/favicon.png",
+      "bundler": "metro"
     },
     "plugins": [
       [
@@ -37,6 +40,7 @@
     ],
     "experiments": {
       "typedRoutes": true
-    }
+    },
+    "platforms": ["ios", "android", "web"]
   }
 }
