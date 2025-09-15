@@ -11,9 +11,9 @@ import {
 } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { Search, Star, MapPin, Clock } from "lucide-react-native";
-import { router } from "expo-router";
-import { businesses, categories } from "@/data/mockData";
-import type { Business } from "@/types/business";
+//import { router } from "expo-router";
+import { businesses, categories } from "../data/mockData";
+import type { Business } from "../types/business";
 
 export default function HomeScreen() {
   const [searchQuery, setSearchQuery] = useState<string>("");
@@ -29,7 +29,7 @@ export default function HomeScreen() {
   const renderBusinessCard = ({ item }: { item: Business }) => (
     <TouchableOpacity
       style={styles.businessCard}
-      onPress={() => router.push(`/business/${item.id}`)}
+      //onPress={() => router.push(`/business/${item.id}`)}
     >
       <Image source={{ uri: item.imageUrl }} style={styles.businessImage} />
       <View style={styles.businessInfo}>

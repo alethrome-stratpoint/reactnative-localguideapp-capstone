@@ -9,7 +9,7 @@ import {
   Linking,
 } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
-import { useLocalSearchParams, router } from "expo-router";
+//import { useLocalSearchParams, router } from "expo-router";
 import {
   ArrowLeft,
   Star,
@@ -20,11 +20,12 @@ import {
   Share,
   Heart,
 } from "lucide-react-native";
-import { businesses } from "@/data/mockData";
-import type { Business } from "@/types/business";
+import { businesses } from "@/src/data/mockData";
+//import type { Business } from "@/types/business";
 
-export default function BusinessDetailScreen() {
-  const { id } = useLocalSearchParams<{ id: string }>();
+export default function BusinessDetailScreen({ route }: { route: any }) {
+  //const { id } = useLocalSearchParams<{ id: string }>();
+  const { id } = route.params || {};
   const [isFavorite, setIsFavorite] = useState<boolean>(false);
   
   const business = businesses.find((b) => b.id === id);
@@ -55,7 +56,7 @@ export default function BusinessDetailScreen() {
       <View style={styles.header}>
         <TouchableOpacity
           style={styles.backButton}
-          onPress={() => router.back()}
+          onPress={() => route.back()}
         >
           <ArrowLeft size={24} color="#111827" />
         </TouchableOpacity>

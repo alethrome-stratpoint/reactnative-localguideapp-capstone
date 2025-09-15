@@ -8,7 +8,7 @@ import {
 } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { MapPin, List, Filter } from "lucide-react-native";
-import { businesses } from "@/data/mockData";
+import { businesses } from "@/src/data/mockData";
 
 export default function ExploreScreen() {
   const [viewMode, setViewMode] = useState<"map" | "list">("map");
